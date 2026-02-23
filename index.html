@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Music Rush</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 id="title">MUSIC RUSH</h1>
+<p id="desc">Finish the lyric!</p>
+
+<div id="menu">
+  <button onclick="startGame('easy')">Easy</button>
+  <button onclick="startGame('medium')">Medium</button>
+  <button onclick="startGame('hard')">Hard</button>
+</div>
+
+<div id="game" style="display:none;">
+  <p id="lyric"></p>
+  <input type="text" id="answer">
+  <br><br>
+  <button onclick="submitAnswer()">Submit</button>
+  <p id="message"></p>
+</div>
+
+<div id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
